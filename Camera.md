@@ -1,0 +1,23 @@
+* [ebay](http://www.ebay.com/itm/Raspberry-Pi-Camera-Board-w-M12x0-5-mount-Lens-/271643090285?pt=LH_DefaultDomain_0&hash=item3f3f309d6d)
+* [Rpi Camera Module](http://elinux.org/Rpi_Camera_Module)
+* [3](http://habrahabr.ru/post/196598/)
+* [4](http://habrahabr.ru/post/181930/)
+* [5](http://habrahabr.ru/post/208058/)
+* [Motion на Rpi](http://habrahabr.ru/post/168589/)
+* [7](http://habrahabr.ru/post/168589/)
+* [8](http://habrahabr.ru/post/202334/)
+* [9](http://habrahabr.ru/post/180227/)
+* [10](http://habrahabr.ru/post/153611/)
+
+1. For some strange reason webcam on PI did not want to shoot images 640x480, only 320x200, can supply enough? 
+2. Without LED flasher was not clear whether it works! I highly recommend doing the operation indicator plant eventually got out of the frame, it is necessary to examine the question in advance and make the appropriate equipment 
+3. Sun - well, very bright, the camera go crazy;)
+
+* [11](http://habrahabr.ru/company/itseez/blog/207314/)
+* [12](http://habrahabr.ru/post/200934/)
+* [13](http://habrahabr.ru/company/camira/blog/226351/)
+* [Rotate the camera](http://habrahabr.ru/post/185604/)
+
+# See also
+
+* [[IR]]
