@@ -25,3 +25,7 @@ Wayland, Weston (compositing manager Wayland), Pixmap, Smalltalk, Squeek.
 
 ## Additional projects
 * [Additional projects](http://habrahabr.ru/company/medgadgets/blog/241437/)
+
+# See also
+
+* [[IoT]]
