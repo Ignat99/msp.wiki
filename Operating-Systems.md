@@ -12,4 +12,4 @@
 * [[Android Transporter]]
 * [[Arch]]
 * [[Home]]
-* [[Miner Bitcoin]]
+* [[Miner - Bitcoin]]
