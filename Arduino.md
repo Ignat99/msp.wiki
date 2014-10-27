@@ -4,3 +4,6 @@
 * [USB cable](http://blog.oscarliang.net/connect-raspberry-pi-and-arduino-usb-cable/)
 
 # See also
+
+* [[Camera]]
+* [[IR]]
