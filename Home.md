@@ -14,6 +14,7 @@
 * [VNC](http://www.raspberrypi.org/documentation/remote-access/vnc/README.md) ( [1](http://habrahabr.ru/post/212661/), [3G](http://habrahabr.ru/company/xakep/blog/183760/) )
 * [OpenHab](http://code.google.com/p/openhab/) ( [OpenHab - github](https://github.com/openhab/openhab) )
 * [Synchronization MacBook](http://habrahabr.ru/post/225655/)
+* [CISCO](http://habrahabr.ru/post/192188/)
 
 Wayland, Weston (compositing manager Wayland), Pixmap, Smalltalk, Squeek.
 
