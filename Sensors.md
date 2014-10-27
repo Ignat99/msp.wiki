@@ -7,6 +7,7 @@
 * [4](http://habrahabr.ru/company/oriense/blog/224679/)
 * [5](http://habrahabr.ru/post/205246/)
 * [6](http://habrahabr.ru/post/211701/)
+* [ACP-CAP](http://habrahabr.ru/post/212459/)
 
 # See also
 
