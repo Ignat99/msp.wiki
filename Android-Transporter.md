@@ -1,0 +1,5 @@
+* [AndroidTransporterPlayer](https://github.com/esrlabs/AndroidTransporterPlayer)
+* [ESRLabs-Asus-Nexus-7-Android-Transporter-2012-10-04.zip](esrlabs.com/downloads/ESRLabs-Asus-Nexus-7-Android-Transporter-2012-10-04.zip)
+* [developers.google.com](https://developers.google.com/android/nexus/images#nakasi)
+* [Blog](http://himmele.blogspot.com.es/2012/06/android-transporter-on-raspberry-pi.html)
+* [Mindroid.cpp](https://github.com/Himmele/Mindroid.cpp)
