@@ -17,6 +17,7 @@
 * [Synchronization MacBook](http://habrahabr.ru/post/225655/)
 * [CISCO](http://habrahabr.ru/post/192188/)
 * [LED Strip Light](http://habrahabr.ru/post/203532/)
+* [QEMU](http://habrahabr.ru/post/216205/)
 
 Wayland, Weston (compositing manager Wayland), Pixmap, Smalltalk, Squeek.
 
