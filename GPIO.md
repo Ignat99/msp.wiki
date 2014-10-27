@@ -10,6 +10,8 @@ GPIO - Surprise us suffer if we change the type of numbers from long to int. Wil
 * [AdvaBoard RPi1](http://www.advamation.com/products/embeddedpc/advaboard.html)
 * [10](http://habrahabr.ru/post/231869/)
 * [GPIO Linux Driver](http://habrahabr.ru/post/206148/)
+* [11](http://habrahabr.ru/post/207138/)
 
 # See also
 * [[SPI]]
+* [[I2c]]
