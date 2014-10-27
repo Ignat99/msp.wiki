@@ -2,7 +2,8 @@
 
 ## Info about Raspberry Pi B+.
 
-[BCM2835 GPIOs ](https://github.com/raspberrypi/hats)
+* [BCM2835 GPIOs ](https://github.com/raspberrypi/hats)
+* [Register Identification](http://habrahabr.ru/company/intel/blog/220203/)
 
 ## Soft
 * [NOOBS downloads](http://www.raspberrypi.org/downloads/)
