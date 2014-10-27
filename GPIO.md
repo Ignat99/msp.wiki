@@ -11,6 +11,7 @@ GPIO - Surprise us suffer if we change the type of numbers from long to int. Wil
 * [10](http://habrahabr.ru/post/231869/)
 * [GPIO Linux Driver](http://habrahabr.ru/post/206148/)
 * [Сlock](http://habrahabr.ru/post/207138/)
+* [VFD Display Futaba GP1183A01B](http://habrahabr.ru/post/219251/)
 
 # See also
 * [[SPI]]
