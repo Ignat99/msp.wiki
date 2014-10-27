@@ -11,4 +11,4 @@
 * [Update](https://github.com/Hexxeh/rpi-update)
 * [Build system](http://habrahabr.ru/post/172349/)
 * [SSH](http://www.raspberrypi.org/documentation/remote-access/ssh/README.md)
-* [VNC](http://www.raspberrypi.org/documentation/remote-access/vnc/README.md) ( [1](http://habrahabr.ru/post/212661/), [2](http://habrahabr.ru/company/xakep/blog/183760/) )
+* [VNC](http://www.raspberrypi.org/documentation/remote-access/vnc/README.md) ( [1](http://habrahabr.ru/post/212661/), [3G](http://habrahabr.ru/company/xakep/blog/183760/) )
