@@ -18,6 +18,12 @@
 * [13](http://habrahabr.ru/company/camira/blog/226351/)
 * [Rotate the camera](http://habrahabr.ru/post/185604/)
 
+4. On the good would have to take the normal camera.
+5. Right permanent lighting. 
+6. Deliver the correct germ. 
+7. Properly mount (add music).
+
 # See also
 
 * [[IR]]
+* [[Music]]
