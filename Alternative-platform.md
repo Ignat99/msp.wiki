@@ -3,3 +3,5 @@
 * [Olimex](http://olimex.wordpress.com/)
 * [OLIMEXINO-85-KIT](https://www.olimex.com/Products/Duino/AVR/OLIMEXINO-85-KIT/open-source-hardware)
 * [VoCore](https://www.indiegogo.com/projects/vocore-a-coin-sized-linux-computer-with-wifi)
+* [MB 77.07](http://habrahabr.ru/post/234541/) [RC "Module"](https://github.com/RC-MODULE)
+* [D-Link DIR-320](http://habrahabr.ru/post/135790/)
