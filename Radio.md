@@ -11,8 +11,11 @@
         unsigned int fracval = frac*clocksPerSample;
         
 No, it's all the same FIR) Do not use old output value ... But somehow he strangely written, that normal recording of this filter:
-y[n]=x[n](1-f)+x[n-1]*f
+
+    y[n]=x[n](1-f)+x[n-1]*f
+
 Here, y [n] - the output sample, x [n] - the input, x [n-1] - last input, f - factor 1 / (1-fmconstant).
+
     ffmpeg -i 1.mp3 -f wav -acodec pcm_s16le -ar 22050 -ac 1 — | sudo ./pifm — 200.0
     mplayer -quiet -vo null -vc dummy -af resample=22500,pan=1:0.5:0.5,format=s16ne -channels 1 -ao pcm:waveheader:file=«rawaudio.wav» 1.mp3
 
