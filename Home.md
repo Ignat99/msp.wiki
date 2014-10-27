@@ -18,6 +18,7 @@
 * [CISCO](http://habrahabr.ru/post/192188/)
 * [LED Strip Light](http://habrahabr.ru/post/203532/)
 * [QEMU](http://habrahabr.ru/post/216205/)
+* [Animation Studio](http://trevorappleton.blogspot.co.uk/2014/01/creating-animation-studio-with.html)
 
 Wayland, Weston (compositing manager Wayland), Pixmap, Smalltalk, Squeek.
 
