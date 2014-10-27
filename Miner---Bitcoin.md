@@ -1,0 +1,5 @@
+* [1](http://habrahabr.ru/post/192332/)
+* [forums.butterflylabs.com](https://forums.butterflylabs.com/showwiki.php?title=Tutorials:Raspberry+Pi+Mining+with+Arch+Linux)
+* [3](http://habrahabr.ru/post/185392/)
+* [4](http://habrahabr.ru/post/185984/)
+* [5](http://habrahabr.ru/post/192636/)
