@@ -1,5 +1,14 @@
-Welcome to the msp wiki!
+# Welcome to the msp wiki!
 
-Info about Raspberry Pi B+.
+## Info about Raspberry Pi B+.
 
 [BCM2835 GPIOs ](https://github.com/raspberrypi/hats)
+
+## Soft
+* [NOOBS downloads](http://www.raspberrypi.org/downloads/)
+* [x2go - remote access](http://habrahabr.ru/post/240283/)
+* [Linux install](http://www.raspberrypi.org/documentation/installation/installing-images/linux.md)
+* [Update](https://github.com/Hexxeh/rpi-update)
+* [Build system](http://habrahabr.ru/post/172349/)
+* [SSH](http://www.raspberrypi.org/documentation/remote-access/ssh/README.md)
+* [VNC](http://www.raspberrypi.org/documentation/remote-access/vnc/README.md) ( [1](http://habrahabr.ru/post/212661/), [2](http://habrahabr.ru/company/xakep/blog/183760/) )
