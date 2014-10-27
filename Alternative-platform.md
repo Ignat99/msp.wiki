@@ -1,0 +1,5 @@
+[Odroid W](http://habrahabr.ru/post/240823/)
+[You can't bye the Odroid-W anymore](http://olimex.wordpress.com/2014/08/28/who-fears-from-the-competition-rpi-foundation-pressed-broadcom-to-stop-selling-bcm2835-to-competing-projects/)
+[Olimex](http://olimex.wordpress.com/)
+[OLIMEXINO-85-KIT](https://www.olimex.com/Products/Duino/AVR/OLIMEXINO-85-KIT/open-source-hardware)
+[VoCore](https://www.indiegogo.com/projects/vocore-a-coin-sized-linux-computer-with-wifi)
