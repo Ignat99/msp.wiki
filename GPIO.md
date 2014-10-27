@@ -1,0 +1,12 @@
+* [Python code](http://habrahabr.ru/post/234939/)
+* [2](http://habrahabr.ru/company/medgadgets/blog/229749/)
+* [3](http://elinux.org/Rpi_Low-level_peripherals#General_Purpose_Input.2FOutput_.28GPIO.29)
+* [4](http://habrahabr.ru/post/162651/)
+* [DS1621 - JavaME](http://habrahabr.ru/post/210592/)
+GPIO - Surprise us suffer if we change the type of numbers from long to int. Will run faster by almost 2 times.
+* [6](http://habrahabr.ru/post/209470/)
+* [Expander on i2c bus](http://habrahabr.ru/post/206782/)
+* [Linux Framebuffer drivers for small TFT LCD display modules](https://github.com/notro/fbtft)
+* [AdvaBoard RPi1](http://www.advamation.com/products/embeddedpc/advaboard.html)
+* [10](http://habrahabr.ru/post/231869/)
+* [GPIO Linux Driver](http://habrahabr.ru/post/206148/)
