@@ -15,6 +15,7 @@
 * [OpenHab](http://code.google.com/p/openhab/) ( [OpenHab - github](https://github.com/openhab/openhab) )
 * [Synchronization MacBook](http://habrahabr.ru/post/225655/)
 * [CISCO](http://habrahabr.ru/post/192188/)
+* [LED Strip Light](http://habrahabr.ru/post/203532/)
 
 Wayland, Weston (compositing manager Wayland), Pixmap, Smalltalk, Squeek.
 
