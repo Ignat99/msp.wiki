@@ -21,6 +21,8 @@
 * [Animation Studio](http://trevorappleton.blogspot.co.uk/2014/01/creating-animation-studio-with.html)
 * [Search server](http://habrahabr.ru/post/209184/)
 * [Dashboard](http://habrahabr.ru/company/xakep/blog/225249/)
+* [Boot to Qt](http://habrahabr.ru/post/181141/)
+* [Pycrypto](https://github.com/mothran/bunny)
 
 Wayland, Weston (compositing manager Wayland), Pixmap, Smalltalk, Squeek.
 
