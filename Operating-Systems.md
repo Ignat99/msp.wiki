@@ -1,5 +1,8 @@
 * [RPi Distributions](http://elinux.org/RPi_Distributions)
 * [ROS](http://habrahabr.ru/post/225845/)
+* [Kali Linux](http://habrahabr.ru/company/pentestit/blog/172657/)
+
+Deploy Linux added support Kali Linux, now anyone can it on your smart or tablet with android stick!
 
 [Supervisor](http://supervisord.org/) is quite good, and there in the repositories Debian. Able to benefit from logging conclusion run at startup and restart death. And web muzzle is.
 
