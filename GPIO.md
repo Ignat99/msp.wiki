@@ -1,4 +1,6 @@
 * [RPi.GPIO Quick Reference updated for Raspberry Pi B+](http://raspi.tv/2014/rpi-gpio-quick-reference-updated-for-raspberry-pi-b)
+* [Raspberry Pi B+ testing all the GPIO ports](http://raspi.tv/2014/raspberry-pi-b-testing-all-the-gpio-ports)
+* [Using the Raspberry Pi GPIO with Python](http://maxembedded.com/2014/07/25/using-raspberry-pi-gpio-using-python/)
 
 ## http://habrahabr.ru
 
