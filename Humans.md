@@ -3,7 +3,8 @@
 
 Play Internet radio:
 
-oxplayer listen2.myradio24.com:9000/8304
+     oxplayer listen2.myradio24.com:9000/8304
 
 Exit:
-q
+
+     q
