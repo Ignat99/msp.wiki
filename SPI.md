@@ -1,3 +1,4 @@
+* [SPI](http://www.raspberrypi.org/documentation/hardware/raspberrypi/spi/README.md)
 * [1](http://habrahabr.ru/post/214901/)
 * [Сhip programmer](http://habrahabr.ru/post/211574/)
 * [3](http://flashrom.org/RaspberryPi)
