@@ -2,10 +2,6 @@
 * [Raspberry Pi B+ testing all the GPIO ports](http://raspi.tv/2014/raspberry-pi-b-testing-all-the-gpio-ports)
 * [Using the Raspberry Pi GPIO with Python](http://maxembedded.com/2014/07/25/using-raspberry-pi-gpio-using-python/)
 
-    sudo apt-get update
-    sudo apt-get dist-upgrade
-    sudo apt-get install python-rpi.gpio python3-rpi.gpio
-
 ## http://habrahabr.ru
 
 * [Python code](http://habrahabr.ru/post/234939/)
