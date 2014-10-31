@@ -23,6 +23,7 @@
 * [Dashboard](http://habrahabr.ru/company/xakep/blog/225249/)
 * [Boot to Qt](http://habrahabr.ru/post/181141/)
 * [Pycrypto](https://github.com/mothran/bunny)
+* [PuTTY, Xming](http://raspberrypi.ru/blog/readblog/42.html)
 
 Wayland, Weston (compositing manager Wayland), Pixmap, Smalltalk, Squeek.
 
