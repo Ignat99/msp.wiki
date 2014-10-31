@@ -12,6 +12,13 @@ GPIO - Surprise us suffer if we change the type of numbers from long to int. Wil
 * [GPIO Linux Driver](http://habrahabr.ru/post/206148/)
 * [Сlock](http://habrahabr.ru/post/207138/)
 * [VFD Display Futaba GP1183A01B](http://habrahabr.ru/post/219251/)
+* [GPIO для чайников (часть 1)](http://raspberrypi.ru/blog/readblog/43.html)
+* [GPIO для чайников (Часть 2)](http://raspberrypi.ru/blog/readblog/45.html)
+* [GPIO для чайников (Часть 3)](http://raspberrypi.ru/blog/readblog/47.html)
+* [GPIO для чайников (Часть 4)](http://raspberrypi.ru/blog/readblog/50.html)
+* [GPIO для чайников (дополнение)](raspberrypi.ru/blog/readblog/131.html)
+* [GPIO для чайников (часть 5) ](http://raspberrypi.ru/blog/readblog/133.html)
+* [GPIO для чайников (часть 5-продолжение)](http://raspberrypi.ru/blog/readblog/135.html)
 
 # See also
 * [[SPI]]
