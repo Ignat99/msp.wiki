@@ -8,3 +8,4 @@ Play Internet radio:
 Exit from oxplayer:
 
      q
+* [Player mpd](http://mpd.wikia.com/wiki/What_MPD_Is_and_Is_Not)
