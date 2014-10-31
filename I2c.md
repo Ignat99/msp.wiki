@@ -4,6 +4,7 @@
 * [Save ports (connection buttons on i2c)](http://raspberrypi.ru/blog/readblog/535.html)
 * [Connecting a 16x2 character LCD display on the I2C](http://raspberrypi.ru/blog/readblog/533.html)
 * [AK8973](http://raspberrypi.ru/blog/readblog/461.html)
+* [I2C 1-Wire RTC](http://raspberrypi.ru/blog/readblog/276.html)
 
 # See also
 
