@@ -26,7 +26,7 @@ GPIO - Surprise us suffer if we change the type of numbers from long to int. Wil
 * [GPIO для чайников (Часть 2)](http://raspberrypi.ru/blog/readblog/45.html)
 * [GPIO для чайников (Часть 3)](http://raspberrypi.ru/blog/readblog/47.html)
 * [GPIO для чайников (Часть 4)](http://raspberrypi.ru/blog/readblog/50.html)
-* [GPIO для чайников (дополнение)](raspberrypi.ru/blog/readblog/131.html)
+* [GPIO для чайников (дополнение)](http://raspberrypi.ru/blog/readblog/131.html)
 * [GPIO для чайников (часть 5) ](http://raspberrypi.ru/blog/readblog/133.html)
 * [GPIO для чайников (часть 5-продолжение)](http://raspberrypi.ru/blog/readblog/135.html)
 * [GPIO WiFi internet radio (часть 5-корпус)](http://raspberrypi.ru/blog/readblog/289.html)
