@@ -1,0 +1,1 @@
+* [human speech recognition](http://raspberrypi.ru/blog/readblog/155.html)
