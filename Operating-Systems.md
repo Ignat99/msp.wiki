@@ -1,5 +1,6 @@
 * [RPi Distributions](http://elinux.org/RPi_Distributions)
 * [ROS](http://habrahabr.ru/post/225845/)
+* [RISC OS](http://raspberrypi.ru/blog/readblog/124.html)
 * [Kali Linux](http://habrahabr.ru/company/pentestit/blog/172657/)
 
 Deploy Linux added support Kali Linux, now anyone can it on your smart or tablet with android stick!
