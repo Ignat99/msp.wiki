@@ -18,6 +18,7 @@
 * [13](http://habrahabr.ru/company/camira/blog/226351/)
 * [Rotate the camera](http://habrahabr.ru/post/185604/)
 * [Game Streaming](http://limelight-stream.com/)
+* [16](http://raspberrypi.ru/blog/readblog/400.html)
 
 4. On the good would have to take the normal camera.
 5. Right permanent lighting. 
