@@ -1,0 +1,1 @@
+* [minecraft pi eidtion](http://raspberrypi.ru/blog/readblog/132.html)
