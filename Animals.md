@@ -4,4 +4,4 @@
 # See also
 
 * [[Camera]]
-* [[Human]]
+* [[Humans]]
