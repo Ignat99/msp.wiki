@@ -12,6 +12,7 @@ Exit from oxplayer:
      q
 * [Player mpd](http://mpd.wikia.com/wiki/What_MPD_Is_and_Is_Not)
 
+
      export USER='pi' sudo python /home/pi/<python_radio> exit 0
 
      sudo chmod 755 /etc/init.d/autostart.sh
