@@ -1,3 +1,5 @@
+* [RPi.GPIO Quick Reference updated for Raspberry Pi B+](http://raspi.tv/2014/rpi-gpio-quick-reference-updated-for-raspberry-pi-b)
+
 ## http://habrahabr.ru
 
 * [Python code](http://habrahabr.ru/post/234939/)
