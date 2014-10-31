@@ -1,3 +1,5 @@
+## http://habrahabr.ru
+
 * [Python code](http://habrahabr.ru/post/234939/)
 * [2](http://habrahabr.ru/company/medgadgets/blog/229749/)
 * [3](http://elinux.org/Rpi_Low-level_peripherals#General_Purpose_Input.2FOutput_.28GPIO.29)
@@ -12,6 +14,9 @@ GPIO - Surprise us suffer if we change the type of numbers from long to int. Wil
 * [GPIO Linux Driver](http://habrahabr.ru/post/206148/)
 * [Сlock](http://habrahabr.ru/post/207138/)
 * [VFD Display Futaba GP1183A01B](http://habrahabr.ru/post/219251/)
+
+## http://raspberrypi.ru
+
 * [GPIO on Python](http://raspberrypi.ru/blog/readblog/326.html)
 * [GPIO для чайников (часть 1)](http://raspberrypi.ru/blog/readblog/43.html)
 * [GPIO для чайников (Часть 2)](http://raspberrypi.ru/blog/readblog/45.html)
