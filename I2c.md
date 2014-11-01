@@ -1,4 +1,4 @@
-GPIO0 (SDA), GPIO1 (SCL) - outputs I2C interface
+GPIO0 (SDA1), GPIO1 (SCL1), ID_SD ( P1-27 I2C ID EEPROM), ID_SC (P1-28 I2C ID EEPROM) - outputs I2C interface
 
 * [1](http://habrahabr.ru/post/192258/)
 * [2](http://habrahabr.ru/post/175889/)
