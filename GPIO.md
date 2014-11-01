@@ -6,7 +6,7 @@ GPIO pin switching time from one state to another (in other words the length of 
 
 GPIO pins, which operate in the mode of serial interfaces, **can achieve high speeds**, since the serial interface at high speed processor hardware generates clock frequencies and signals according to the rules of a serial interface. For example, using O GPCLK0 possible to obtain a pulse frequency of 100 MHz and above.
 
-The C software cycles through digital GPIO pins have minimum pulse duration - 100 ns, the switching frequency - 5 MHz!
+The C software cycles through digital GPIO pins have minimum pulse duration - 100 ns, the switching frequency - 5 MHz! Compared with Python'om C yielded approximately 185-fold the speed boost.
 
 * [A python module RPi.GPIO](https://pypi.python.org/pypi/RPi.GPIO)
 * [RPi.GPIO Quick Reference updated for Raspberry Pi B+](http://raspi.tv/2014/rpi-gpio-quick-reference-updated-for-raspberry-pi-b)
