@@ -3,6 +3,7 @@
 * [Using the Raspberry Pi GPIO with Python](http://maxembedded.com/2014/07/25/using-raspberry-pi-gpio-using-python/)
 * [First 1-button program](http://sourceforge.net/p/raspberry-gpio-python/tickets/77/)
 * [GPIO pinout](http://pi.gadgetoid.com/pinout)
+* [A python module RPi.GPIO](https://pypi.python.org/pypi/RPi.GPIO)
 
 ## http://habrahabr.ru
 
