@@ -1,0 +1,1 @@
+PCM_CLK, PCM_DOUT -  outputs I2S audio-interface
