@@ -1,5 +1,7 @@
 GPIO0 (SDA1), GPIO1 (SCL1), ID_SD ( P1-27 I2C ID EEPROM), ID_SC (P1-28 I2C ID EEPROM) - outputs I2C interface
 
+At boot time ID_SD, ID_SC interface will be interrogated to look for an EEPROM that identifes the attached board and allows automagic setup of the GPIOs and Linux drivers.
+
 * [1](http://habrahabr.ru/post/192258/)
 * [2](http://habrahabr.ru/post/175889/)
 * [Manage light garland](http://www.instructables.com/id/Wireless-Christmas-Light-Timer-with-Raspberry-Pi-a/?ALLSTEPS)
