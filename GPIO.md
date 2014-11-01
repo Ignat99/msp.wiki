@@ -37,6 +37,10 @@ GPIO - Surprise us suffer if we change the type of numbers from long to int. Wil
 * [GPIO WiFi internet radio (часть 5-корпус)](http://raspberrypi.ru/blog/readblog/289.html)
 * [Simulation of traffic lights by GPIO](http://raspberrypi.ru/blog/readblog/328.html)
 
+## http://hexvolt.blogspot.com
+* [Raspberry Pi. Работаем с GPIO на Python - Часть 1](http://hexvolt.blogspot.com.es/2013/02/raspberry-pi-gpio.html)
+* [Raspberry Pi. Работаем с GPIO на С - Часть 2](http://hexvolt.blogspot.com.es/2013/03/raspberry-pi-gpio-2.html)
+
 # See also
 * [[SPI]]
 * [[I2c]]
