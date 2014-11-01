@@ -1,4 +1,4 @@
-SDA, SCL - outputs I2C interface
+GPIO0 (SDA), GPIO1 (SCL) - outputs I2C interface
 
 * [1](http://habrahabr.ru/post/192258/)
 * [2](http://habrahabr.ru/post/175889/)
