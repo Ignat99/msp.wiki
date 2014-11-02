@@ -25,6 +25,8 @@
 6. Deliver the correct germ. 
 7. Properly mount (add music).
 
+* [17 - Робот для видеонаблюдения на Raspberry Pi](http://xakep.ru/video-robots-rapberry-pi/)
+
 # See also
 
 * [[IR]]
