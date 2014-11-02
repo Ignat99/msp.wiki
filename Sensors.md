@@ -2,6 +2,7 @@
 * [amazon.com](http://www.amazon.com/gp/product/B00CBDUD60/ref=as_li_tl?ie=UTF8&camp=1789&creative=390957&creativeASIN=B00CBDUD60&linkCode=as2&tag=1stofmaymomsday-20&linkId=FO5KVNOW7AUDLR4K)
 * [3](http://habrahabr.ru/post/234609/)
 * [Weather Sensors](http://airpi.es/step1.php)
+* [Устройство преобразования энергии статического электричества](http://www.findpatent.ru/patent/250/2504129.html)
 
 # GPS - Nameplates - 3G - Accelerometer
 
