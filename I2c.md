@@ -10,6 +10,7 @@ At boot time ID_SD, ID_SC interface will be interrogated to look for an EEPROM t
 * [Connecting a 16x2 character LCD display on the I2C](http://raspberrypi.ru/blog/readblog/533.html)
 * [AK8973](http://raspberrypi.ru/blog/readblog/461.html)
 * [I2C 1-Wire RTC](http://raspberrypi.ru/blog/readblog/276.html)
+* [I2C and Raspbian wheezy](https://www.abelectronics.co.uk/i2c-raspbian-wheezy/info.aspx)
 
 # See also
 
