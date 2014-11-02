@@ -53,3 +53,4 @@ GPIO - Surprise us suffer if we change the type of numbers from long to int. Wil
 * [[SPI]]
 * [[I2c]]
 * [[Operating Systems]]
+* [[ADC]]
