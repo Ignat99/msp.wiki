@@ -11,7 +11,6 @@
 * [x2go - remote access](http://habrahabr.ru/post/240283/)
 * [Linux install](http://www.raspberrypi.org/documentation/installation/installing-images/linux.md)
 * [Update](https://github.com/Hexxeh/rpi-update)
-* [Build system](http://habrahabr.ru/post/172349/)
 * [SSH](http://www.raspberrypi.org/documentation/remote-access/ssh/README.md)
 * [VNC](http://www.raspberrypi.org/documentation/remote-access/vnc/README.md) ( [1](http://habrahabr.ru/post/212661/), [3G](http://habrahabr.ru/company/xakep/blog/183760/) )
 * [OpenHab](http://code.google.com/p/openhab/) ( [OpenHab - github](https://github.com/openhab/openhab) )
@@ -32,5 +31,5 @@ Wayland, Weston (compositing manager Wayland), Pixmap, Smalltalk, Squeek.
 * [Additional projects](http://habrahabr.ru/company/medgadgets/blog/241437/)
 
 # See also
-
+* [[Build system]]
 * [[IoT]]
