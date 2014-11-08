@@ -13,3 +13,5 @@
 * [How to wire a Raspberry Pi to a Sainsmart 5v Relay Board](http://www.raspberrypi.org/forums/viewtopic.php?t=36225)
 * [X200 EXPANSION BOARD (with ULN2803) for RPi B+](http://www.suptronics.com/Xseries/x200.html)
 * [SainSmart 8-Channel 5V Solid State Relay Module](http://www.amazon.com/gp/product/B006J4G45G/ref=as_li_qf_sp_asin_il_tl?ie=UTF8&camp=1789&creative=9325&creativeASIN=B006J4G45G&linkCode=as2&tag=nascdigipres-20)
+* [SainSmart 2 Channel 5V Solid State Relay Module Board](http://www.sainsmart.com/arduino-compatibles-1/relay/solid-state-relay/sainsmart-2-channel-5v-solid-state-relay-module-board-omron-ssr-avr-dsp-arduino.html)
+* [Power supply confirmed as 5V micro USB](http://www.raspberrypi.org/power-supply-confirmed-as-5v-micro-usb/)
