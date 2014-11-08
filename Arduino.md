@@ -8,3 +8,4 @@
 * [[Camera]]
 * [[IR]]
 * [[Sensors]]
+* [[Visual interfaces]]
