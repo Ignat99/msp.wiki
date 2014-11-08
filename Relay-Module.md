@@ -12,3 +12,4 @@
 * [ SupTronics Expansion Board Made for Raspberry Pi](http://www.dx.com/p/expansion-board-made-for-raspberry-pi-multicolor-black-278750#.VF5-S9AShE4)
 * [How to wire a Raspberry Pi to a Sainsmart 5v Relay Board](http://www.raspberrypi.org/forums/viewtopic.php?t=36225)
 * [X200 EXPANSION BOARD (with ULN2803) for RPi B+](http://www.suptronics.com/Xseries/x200.html)
+* [SainSmart 8-Channel 5V Solid State Relay Module](http://www.amazon.com/gp/product/B006J4G45G/ref=as_li_qf_sp_asin_il_tl?ie=UTF8&camp=1789&creative=9325&creativeASIN=B006J4G45G&linkCode=as2&tag=nascdigipres-20)
