@@ -1,7 +1,7 @@
-* [Moisture sensing](http://wemakethings.net/chirp/)
+* [chirp!](http://wemakethings.net/chirp/)
 * [Chirp/Graphite](https://github.com/JasperWallace/chirp-graphite)
 
 ## See also
 
-*[[Sensors]]
-*[[I2c]]
+* [[Sensors]]
+* [[I2c]]
