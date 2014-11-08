@@ -2,6 +2,7 @@
 * [ccu.io - doc](https://github.com/hobbyquaker/ccu.io/blob/master/doc/README-ru.md)
 * [ccu.io - sensors](http://www.megasensor.com/gotovye-resheniya/avtomatizaciya-zdanij/sistema-umnyj-dom-HomeMatic)
 * [ccu.io - graphics](https://github.com/hobbyquaker/CCU-IO-Highcharts)
+* [Arduino FBD LAD](http://habrahabr.ru/company/flprog/blog/242335/)
 
 # Web
 
