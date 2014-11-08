@@ -1,2 +1,6 @@
 * [Raspberry Pi Relay Module Interface Board](https://github.com/fixedd/RPi_Relay_Interface)
 * [SainSmart 8 Channel DC 5V Relay Module for Arduino Raspberry Pi](http://www.sainsmart.com/8-channel-dc-5v-relay-module-for-arduino-pic-arm-dsp-avr-msp430-ttl-logic.html)
+* [SSR-40 DA](http://imgur.com/bkY8k9q)
+* [8 Channel DC 5V Relay Module for Arduino Raspberry Pi DSP AVR PIC ARM](http://www.ebay.com.sg/itm/8-Channel-DC-5V-Relay-Module-for-Arduino-Raspberry-Pi-DSP-AVR-PIC-ARM-/261310964630?pt=LH_DefaultDomain_0&hash=item3cd758e396)
+* [ULN2003 or 7407](http://www.raspberrypi.org/forums/download/file.php?id=4658)
+* [Question about using the RPi with a relay](http://www.raspberrypi.org/forums/viewtopic.php?f=63&t=35155&hilit=ULN2003+7407&start=50)
