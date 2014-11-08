@@ -7,3 +7,4 @@
 
 * [[Camera]]
 * [[IR]]
+* [[Sensors]]
