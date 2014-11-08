@@ -3,6 +3,7 @@
 * [ccu.io - sensors](http://www.megasensor.com/gotovye-resheniya/avtomatizaciya-zdanij/sistema-umnyj-dom-HomeMatic)
 * [ccu.io - graphics](https://github.com/hobbyquaker/CCU-IO-Highcharts)
 * [Arduino FBD LAD](http://habrahabr.ru/company/flprog/blog/242335/)
+* [Arduino Nano v 3.1 and LabVIEW](http://habrahabr.ru/post/242377/)
 
 # Web
 
