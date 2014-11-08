@@ -12,7 +12,6 @@ When stumbled upon these sensors do experiments. Used 5 sensors DHT22, which are
 * [ds18b20](http://we.easyelectronics.ru/part/samodelnyy-termozond-na-baze-ds18b20.html)
 * [OneWire](http://playground.arduino.cc/Learning/OneWire)
 * [11](http://www.maximintegrated.com/en/app-notes/index.mvp/id/214)
-* [Arduino CO2](http://habrahabr.ru/post/242521/)
 * [Arduino Nano v 3.1](http://habrahabr.ru/post/242377/)
 
 ## See also
