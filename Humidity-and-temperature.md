@@ -6,3 +6,15 @@
 * [6](http://habrahabr.ru/post/222447/)
 
 When stumbled upon these sensors do experiments. Used 5 sensors DHT22, which are located in a row. Write data to a week. The experiments showed that one sensor was clearly defective, the remaining moisture readings differed by 10%. The temperature was recorded all the same.
+
+* [Waterproof Digital Thermal Probe or Sensor DS18B20 Length 1M eBay $1,67](www.ebay.com/itm/170821333658)
+* [One-Wire-Temperature-Sensor](http://devicter.ru/goods/One-Wire-Temperature-Sensor)
+* [ds18b20](http://we.easyelectronics.ru/part/samodelnyy-termozond-na-baze-ds18b20.html)
+* [OneWire](http://playground.arduino.cc/Learning/OneWire)
+* [11](http://www.maximintegrated.com/en/app-notes/index.mvp/id/214)
+* [Arduino CO2](http://habrahabr.ru/post/242521/)
+* [Arduino Nano v 3.1](http://habrahabr.ru/post/242377/)
+
+## See also
+
+* [[Sensors]]
