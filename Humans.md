@@ -24,3 +24,4 @@ Exit from oxplayer:
      
 ## See also
 * [[I2S]]
+* [[Sensors]]
