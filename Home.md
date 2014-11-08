@@ -24,6 +24,7 @@
 * [Boot to Qt](http://habrahabr.ru/post/181141/)
 * [Pycrypto](https://github.com/mothran/bunny)
 * [PuTTY, Xming](http://raspberrypi.ru/blog/readblog/42.html)
+* [Greenhouse monitoring and automation using Java + Raspberry Pi](https://bitbucket.org/Temdegon/greenhouse)
 
 Wayland, Weston (compositing manager Wayland), Pixmap, Smalltalk, Squeek.
 
