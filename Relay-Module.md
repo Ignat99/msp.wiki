@@ -10,3 +10,4 @@
 * [Using the Raspberry Pi to control AC electric power](http://tech.iprock.com/?p=10030)
 * [ULN2803A](http://www.ti.com/product/uln2803a)
 * [ SupTronics Expansion Board Made for Raspberry Pi](http://www.dx.com/p/expansion-board-made-for-raspberry-pi-multicolor-black-278750#.VF5-S9AShE4)
+* [How to wire a Raspberry Pi to a Sainsmart 5v Relay Board](http://www.raspberrypi.org/forums/viewtopic.php?t=36225)
