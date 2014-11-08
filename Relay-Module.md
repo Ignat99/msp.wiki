@@ -4,6 +4,7 @@
 * [8 Channel DC 5V Relay Module for Arduino Raspberry Pi DSP AVR PIC ARM](http://www.ebay.com.sg/itm/8-Channel-DC-5V-Relay-Module-for-Arduino-Raspberry-Pi-DSP-AVR-PIC-ARM-/261310964630?pt=LH_DefaultDomain_0&hash=item3cd758e396)
 * [ULN2003 or 7407](http://www.raspberrypi.org/forums/download/file.php?id=4658)
 * [RPi ULN2003 relay - scheme](http://img7.imageshack.us/img7/5451/rpiuln2003relay.jpg)
+* [NTE Electronics, Inc. NTE2018](http://ex-en.alliedelec.com/search/productdetail.aspx?SKU=70215985)
 * [Question about using the RPi with a relay](http://www.raspberrypi.org/forums/viewtopic.php?f=63&t=35155&hilit=ULN2003+7407&start=50)
 * [Modifying the sainsmart 4 relay module](http://www.raspberrypi.org/forums/viewtopic.php?f=37&t=63659&p=470954#p470954)
 * [Поэлементный разбор внутренностей простейшей микросхемы — ULN2003](http://habrahabr.ru/company/zeptobars/blog/189388/)
