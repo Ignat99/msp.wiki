@@ -1,1 +1,2 @@
 * [Raspberry Pi Relay Module Interface Board](https://github.com/fixedd/RPi_Relay_Interface)
+* [SainSmart 8 Channel DC 5V Relay Module for Arduino Raspberry Pi](http://www.sainsmart.com/8-channel-dc-5v-relay-module-for-arduino-pic-arm-dsp-avr-msp430-ttl-logic.html)
