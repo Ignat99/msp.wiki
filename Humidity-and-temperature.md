@@ -15,6 +15,7 @@ When stumbled upon these sensors do experiments. Used 5 sensors DHT22, which are
 * [One-Wire-Temperature-Sensor](http://devicter.ru/goods/One-Wire-Temperature-Sensor)
 * [ds18b20](http://we.easyelectronics.ru/part/samodelnyy-termozond-na-baze-ds18b20.html)
 * [OneWire](http://playground.arduino.cc/Learning/OneWire)
+* [MAX31850/MAX31851](http://datasheets.maximintegrated.com/en/ds/MAX31850-MAX31851.pdf)
 * [11](http://www.maximintegrated.com/en/app-notes/index.mvp/id/214)
 * [LM335A](http://chingachgook.net/arduino/podklyuchenie-analogovogo-datchika-temperatury-lm335a-k-arduino.html)
 * [BME280](http://cxem.net/electronic_news/electronic_news267.php)
