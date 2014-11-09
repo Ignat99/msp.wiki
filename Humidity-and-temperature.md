@@ -1,3 +1,5 @@
+* [AM2315 - Encased I2C Temperature/Humidity Sensor](https://www.adafruit.com/products/1293)
+* [Digital Humidity/ Temperature Sensor DHT44 (RHT05)](http://shop.boxtec.ch/digital-humidity-temperature-sensor-dht44-rht05-p-40846.html?language=en)
 * [1](http://habrahabr.ru/post/167459/)
 * [2](http://habrahabr.ru/post/165747/)
 * [3](http://habrahabr.ru/post/163575/)
