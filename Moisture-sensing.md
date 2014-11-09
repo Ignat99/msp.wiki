@@ -1,5 +1,6 @@
 * [Что-то случилось с цветоком. Как быть?](http://pacpac.ru/forum/viewtopic.php?f=23&t=145&start=10)
 * [The Soil Moisture Sensor](http://gardenbot.org/howTo/soilMoisture/)
+* [Gardencore - temp, light, moisture readings for your garden](https://community.spark.io/t/gardencore-temp-light-moisture-readings-for-your-garden/335)
 * [BEST DIY CHEAP SOIL MOISTURE SENSOR](http://www.cheapvegetablegardener.com/how-to-make-cheap-soil-moisture-sensor-2/)
 * [Step-By-Step Garduino Creation Instructions](http://garduino.dirtnail.com/makemag/stepbystep.html)
 * [chirp!](http://wemakethings.net/chirp/)
