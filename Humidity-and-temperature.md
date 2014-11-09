@@ -14,6 +14,7 @@ When stumbled upon these sensors do experiments. Used 5 sensors DHT22, which are
 * [11](http://www.maximintegrated.com/en/app-notes/index.mvp/id/214)
 * [LM335A](http://chingachgook.net/arduino/podklyuchenie-analogovogo-datchika-temperatury-lm335a-k-arduino.html)
 * [BME280](http://cxem.net/electronic_news/electronic_news267.php)
+* [HR31](http://www.aliexpress.com/store/product/10PCS-LOT-HR31-humidity-sensor-hygrometer-special-humidity-resistance-Quaranteed-100/610023_544705480.html)
 
 ## See also
 
