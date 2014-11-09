@@ -10,6 +10,7 @@
 * [Поэлементный разбор внутренностей простейшей микросхемы — ULN2003](http://habrahabr.ru/company/zeptobars/blog/189388/)
 * [Микросхема ULN2003: описание и схемы применения](http://www.joyta.ru/4575-mikrosxema-uln2003-opisanie-i-sxemy-primeneniya/)
 * [Greenhouse monitoring and automation](http://talks.rosalab.com/Smart_GreenHouse_%28%D0%94%D0%BC%D0%B8%D1%82%D1%80%D0%B8%D0%B9_%D0%AF%D1%81%D0%B5%D0%B2%D0%B8%D1%87,_LVEE-2014%29)
+* [«Java for Farmers»: Greenhouse monitoring and automation using Java + Raspberry Pi](https://bitbucket.org/Temdegon/greenhouse/)
 * [Using the Raspberry Pi to control AC electric power](http://tech.iprock.com/?p=10030)
 * [ULN2803A](http://www.ti.com/product/uln2803a)
 * [SupTronics Expansion Board Made for Raspberry Pi](http://www.dx.com/p/expansion-board-made-for-raspberry-pi-multicolor-black-278750#.VF5-S9AShE4)
