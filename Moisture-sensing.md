@@ -1,3 +1,4 @@
+* [Soil Temperature/Moisture Sensor – SHT10](http://www.adafruit.com/blog/2013/03/14/new-product-soil-temperaturemoisture-sensor-sht10/)
 * [Что-то случилось с цветоком. Как быть?](http://pacpac.ru/forum/viewtopic.php?f=23&t=145&start=10)
 * [The Soil Moisture Sensor](http://gardenbot.org/howTo/soilMoisture/)
 * [Gardencore - temp, light, moisture readings for your garden](https://community.spark.io/t/gardencore-temp-light-moisture-readings-for-your-garden/335)
