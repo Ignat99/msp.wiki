@@ -16,6 +16,9 @@ When stumbled upon these sensors do experiments. Used 5 sensors DHT22, which are
 * [BME280](http://cxem.net/electronic_news/electronic_news267.php)
 * [HR31](http://www.aliexpress.com/store/product/10PCS-LOT-HR31-humidity-sensor-hygrometer-special-humidity-resistance-Quaranteed-100/610023_544705480.html)
 
+* [HIH3610/4000, TMP36/DS18B20](http://electronix.ru/forum/lofiversion/index.php/t69543.html)
+Если рядом нет очень сильных наводок, то нет. делал датчики температуры+влажности  на HIH3610/4000, TMP36/DS18B20 и Меге16, подключал экранированным 4х и 6ти-жильным проводом для систем видеонаблюдения, длина до 50м. сам HIH нужно нагрузить резистором 50..100КОм на землю, последовательно - 10К для защиты выхода, на приемной стороне - фильтрующие конденсаторы 0,1..1 мкФ.
+
 ## See also
 
 * [[Sensors]]
