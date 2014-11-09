@@ -24,6 +24,7 @@ When stumbled upon these sensors do experiments. Used 5 sensors DHT22, which are
 Если рядом нет очень сильных наводок, то нет. делал датчики температуры+влажности  на HIH3610/4000, TMP36/DS18B20 и Меге16, подключал экранированным 4х и 6ти-жильным проводом для систем видеонаблюдения, длина до 50м. сам HIH нужно нагрузить резистором 50..100КОм на землю, последовательно - 10К для защиты выхода, на приемной стороне - фильтрующие конденсаторы 0,1..1 мкФ.
 
 * [DS1621](http://pdfserv.maximintegrated.com/en/ds/DS1621.pdf)
+* [Fridge hacking guide: converting a fridge for fermenting beer](http://www.brewpi.com/fridge-hacking-guide/)
 
 ## See also
 
