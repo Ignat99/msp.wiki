@@ -18,7 +18,7 @@ IR
 
 PSPUniversalRemote
 
-Эмулятро под Андроид
+Emulator PSP for Android
 
 http://4pda.ru/forum/index.php?showtopic=394559&st=10940
 http://www.emucr.com/2012/11/ppsspp-git-20121121.html
