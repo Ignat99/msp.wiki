@@ -21,6 +21,7 @@ PSPUniversalRemote
 Эмулятро под Андроид
 
 http://4pda.ru/forum/index.php?showtopic=394559&st=10940
+http://www.emucr.com/2012/11/ppsspp-git-20121121.html
 
 Кей тестер
 
