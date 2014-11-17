@@ -149,6 +149,7 @@ Plugins
 
 http://4pda.ru/forum/index.php?showtopic=59234
 http://devfaq.ru/ru/q/10377
+http://pspfaqs.ru/faqs/460-macrofire.html
 
 Подключение к Андроид
 
