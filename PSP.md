@@ -86,6 +86,7 @@ http://pspavi.narod2.ru/
 
 Инструменты для Игр
 
+http://www.pspx.ru/forum/showthread.php?t=95713
 https://github.com/joel16/CyanoPSP
 https://github.com/LemonBoy/psptoolchain-buildscripts-patch
 https://github.com/duduclx/PSPDEV
