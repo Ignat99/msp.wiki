@@ -202,6 +202,14 @@ http://pspgames.narod.ru/
 http://hackinformer.com/TN-V/
 http://wololo.net/talk/viewtopic.php?f=53&t=34572
 http://rom-news.org/psp/
+http://pspfaqs.ru/psxgames/92_resident-evil-3-nemesis-1.html
+http://www.qj.net/psp/homebrew-applications/psp-homebrew-audio-mechanica-kai-v02.html
+Теккене
+Нид фо Спиде
+Пис Вокере
+Метал Слаге
+http://cspsp.appspot.com/download.html
+
 
 VHDL
 
