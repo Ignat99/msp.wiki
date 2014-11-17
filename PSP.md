@@ -57,6 +57,7 @@ http://wololo.net/talk/viewtopic.php?f=20&t=1543
 
 Инструменты для PSP
 
+http://code.google.com/p/procfw-mod/downloads/list
 http://pspfaqs.ru/faqs/184-homebrew-customization.html
 http://en.wikibooks.org/wiki/PSP_Programming
 https://github.com/pspdev/psptoolchain
