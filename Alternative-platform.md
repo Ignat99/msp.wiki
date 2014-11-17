@@ -6,3 +6,4 @@
 * [MB 77.07](http://habrahabr.ru/post/234541/) ( [RC "Module"](https://github.com/RC-MODULE) )
 * [D-Link DIR-320](http://habrahabr.ru/post/135790/) 
 * [TP-Link WR841N](http://habrahabr.ru/post/211174/) 
+* [MIPS-based M200 chip and Newton2 platform](http://blog.imgtec.com/mips-processors/mips-based-ingenic-m200-chip-and-newton2-platform-wearables-and-iot)
