@@ -1,6 +1,7 @@
 C lang
 
 PSP
+
 http://www.trickyways.com/2009/10/how-to-install-custom-firmware-cfw-on-psp-1000phat-2000slim/
 http://4pda.ru/forum/index.php?showtopic=157263
 Каталог игр
@@ -10,20 +11,25 @@ http://4pda.ru/forum/index.php?showtopic=138793&st=0&p=3541968&#entry3541968
 http://www.pspx.ru/forum/showthread.php?t=81480#3
 
 Remote control
+
 http://nil.rpc1.org/psp/remote.html
 
 IR
+
 PSPUniversalRemote
 
 Эмулятро под Андроид
+
 http://4pda.ru/forum/index.php?showtopic=394559&st=10940
 
 Кей тестер
+
 http://www.pspx.ru/forum/showthread.php?t=96469
 http://www.pspx.ru/forum/showpost.php?p=1085663&postcount=33
 http://4pda.ru/forum/index.php?showuser=328812
 
 PSP Перепрошивка
+
 http://www.pspx.ru/forum/showthread.php?t=89830
 http://psphelpcustomize.narod.ru/index/0-26
 http://www.pspx.ru/forum/showthread.php?t=102985
@@ -49,6 +55,7 @@ http://forum.ixbt.com/post.cgi?id=print:87:1103&page=28
 http://wololo.net/talk/viewtopic.php?f=20&t=1543
 
 Инструменты для PSP
+
 http://pspfaqs.ru/faqs/184-homebrew-customization.html
 http://en.wikibooks.org/wiki/PSP_Programming
 https://github.com/pspdev/psptoolchain
@@ -73,9 +80,11 @@ https://github.com/Estuibal-YKK/liboauth_mod
 https://github.com/Konosprod/dar-extract
 
 Фильмы
+
 http://pspavi.narod2.ru/
 
 Инструменты для Игр
+
 https://github.com/joel16/CyanoPSP
 https://github.com/LemonBoy/psptoolchain-buildscripts-patch
 https://github.com/duduclx/PSPDEV
@@ -92,6 +101,7 @@ https://github.com/matlink/adhocserver_ynh
 https://github.com/luca1897/Lte-Game-Engine
 
 Графические библиотеки
+
 https://github.com/libcg/gLib2D
 https://github.com/jsgf/pspgl
 https://github.com/dozen/psptter
@@ -106,6 +116,7 @@ https://github.com/xerpi/ya2d
 https://github.com/cjcliffe/CubicVR-2
 
 Крипто
+
 https://github.com/Hykem/psxtract
 https://github.com/cielavenir/psp-savedata-endecrypter
 https://github.com/smiky/psptools
@@ -113,10 +124,12 @@ https://github.com/hgoel0974/SED-PC
 https://github.com/Konosprod/FBE-Tools
 
 On-Line
+
 https://github.com/codestation/bahamut
 https://github.com/xerpi/pspload
 
 Загрузчик
+
 https://github.com/Valantin/leda
 https://github.com/Liuxyly/PSP-Bootloader
 https://github.com/miwelc/PSPRecoveryEBOOT
@@ -126,22 +139,28 @@ https://github.com/freddy-156/PSPMsInst
 http://code.google.com/p/procfw-mod/source/browse/trunk/procfw_source_addon/SmartLoader/eboot.c
 
 Звук
+
 http://www.pspx.ru/forum/showthread.php?t=81253
 
 Plugins
+
 http://4pda.ru/forum/index.php?showtopic=59234
 http://devfaq.ru/ru/q/10377
 
 Подключение к Андроид
+
 http://4pda.ru/forum/index.php?showtopic=244582
 
 Doom
+
 https://github.com/yoyz/psp
 
 PSP_Quake1
+
 https://github.com/atphalix/PSPCube
 
 Майнкрафт
+
 http://lamecraft.weebly.com/
 https://github.com/joel16/Minecraft-LCMod-J16-woolio
 http://dl.qj.net/psp/homebrew-games/psp-homebrew-lamecraft-redstone-mod-v400.html
@@ -149,6 +168,7 @@ http://rutracker.org/forum/viewtopic.php?t=4175991
 http://tfile.me/forum/viewtopic.php?t=578722
 
 Различные игры
+
 http://pspgames.narod.ru/
 http://www.qj.net/psp/homebrew-games/psp-memory-game-11-now-running-on-slims.html
 https://github.com/dsixda/PSP-Memory-Game
@@ -181,6 +201,7 @@ http://wololo.net/talk/viewtopic.php?f=53&t=34572
 http://rom-news.org/psp/
 
 VHDL
+
 https://github.com/Hyvok/PSP-Display-Driver
 Код для дисплея ПЛИС
 https://github.com/xpx/DE0-Nano2PSP_LCD
@@ -190,26 +211,28 @@ https://github.com/svn2github/xvid4psp
 https://github.com/ahart241/PSPwificontroller4Linux
 
 PS3
+
 https://github.com/duduclx/OpenDevScript
 
-www.4pda.ru
 http://4pda.ru/forum/index.php?showtopic=32534
 Aliens vs Predator Requiem [USA].iso
+www.4pda.ru
 
 http://4pda.ru/forum/index.php?showtopic=139345
 http://tfile.me/forum/viewforum.php?f=735
 
 Коды ошибок
+
 http://psp-darkhak.narod.ru/index/0-44
 http://www.pspg.ru/node/379
 http://www.mycompplus.ru/psp/28-lace-trims/196-psp-ohibki.html
 http://www.pspx.ru/forum/showthread.php?t=64913
-
 http://devfaq.ru/ru/search?tag[device]=sony+playstation+portable
 Создание дампов игр
 http://4pda.ru/forum/index.php?showtopic=29158
 
 PSP-110 Батарея for PSP-1004 in Spain
+
 http://www.atbatt.com/amstron-sony-psp-110-replacement-battery.asp
 http://www.elcorteingles.es/es/informacion/ayuda.asp
 902 119 368 clientes@elcorteingles.es
