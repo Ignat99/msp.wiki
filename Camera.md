@@ -11,7 +11,6 @@
 1. For some strange reason webcam on PI did not want to shoot images 640x480, only 320x200, can supply enough? 
 2. Without LED flasher was not clear whether it works! I highly recommend doing the operation indicator plant eventually got out of the frame, it is necessary to examine the question in advance and make the appropriate equipment 
 3. Sun - well, very bright, the camera go crazy;)
-
 * [10](http://habrahabr.ru/post/153611/)
 * [11](http://habrahabr.ru/company/itseez/blog/207314/)
 * [12](http://habrahabr.ru/post/200934/)
@@ -24,7 +23,6 @@
 5. Right permanent lighting. 
 6. Deliver the correct germ. 
 7. Properly mount (add music).
-
 * [17 - Робот для видеонаблюдения на Raspberry Pi](http://xakep.ru/video-robots-rapberry-pi/)
 
 # See also
