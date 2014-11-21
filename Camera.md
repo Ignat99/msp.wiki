@@ -4,7 +4,7 @@
 * [4](http://habrahabr.ru/post/181930/)
 * [5](http://habrahabr.ru/post/208058/)
 * [Motion на Rpi](http://habrahabr.ru/post/168589/)
-* [7](http://habrahabr.ru/post/168589/)
+* [Raspberry Pi as low-cost HD surveillance camera](http://www.codeproject.com/Articles/665518/Raspberry-Pi-as-low-cost-HD-surveillance-camera?msg=4682953#xx4682953xx)
 * [8](http://habrahabr.ru/post/202334/)
 * [9](http://habrahabr.ru/post/180227/)
 * [10](http://habrahabr.ru/post/153611/)
@@ -26,7 +26,6 @@
 7. Properly mount (add music).
 
 * [17 - Робот для видеонаблюдения на Raspberry Pi](http://xakep.ru/video-robots-rapberry-pi/)
-* [Raspberry Pi as low-cost HD surveillance camera](http://www.codeproject.com/Articles/665518/Raspberry-Pi-as-low-cost-HD-surveillance-camera?msg=4682953#xx4682953xx)
 
 # See also
 
