@@ -6,7 +6,6 @@
 * [5](http://habrahabr.ru/post/208058/)
 * [Motion на Rpi](http://habrahabr.ru/post/168589/)
 * [Raspberry Pi as low-cost HD surveillance camera](http://www.codeproject.com/Articles/665518/Raspberry-Pi-as-low-cost-HD-surveillance-camera?msg=4682953#xx4682953xx)
-
 * [16](http://raspberrypi.ru/blog/readblog/400.html)
 * [17 - Робот для видеонаблюдения на Raspberry Pi](http://xakep.ru/video-robots-rapberry-pi/)
 * [8](http://habrahabr.ru/post/202334/)
