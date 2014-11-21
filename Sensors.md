@@ -11,6 +11,10 @@
 * [6](http://habrahabr.ru/post/211701/)
 * [ACP-CAP](http://habrahabr.ru/post/212459/)
 
+# Others
+
+* [8](http://habrahabr.ru/post/243669/)
+
 # See also
 
 * [[Radio]]
