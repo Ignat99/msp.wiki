@@ -6,6 +6,9 @@
 * [5](http://habrahabr.ru/post/208058/)
 * [Motion на Rpi](http://habrahabr.ru/post/168589/)
 * [Raspberry Pi as low-cost HD surveillance camera](http://www.codeproject.com/Articles/665518/Raspberry-Pi-as-low-cost-HD-surveillance-camera?msg=4682953#xx4682953xx)
+
+* [16](http://raspberrypi.ru/blog/readblog/400.html)
+* [17 - Робот для видеонаблюдения на Raspberry Pi](http://xakep.ru/video-robots-rapberry-pi/)
 * [8](http://habrahabr.ru/post/202334/)
 * [9](http://habrahabr.ru/post/180227/)
 
@@ -19,14 +22,11 @@
 * [13](http://habrahabr.ru/company/camira/blog/226351/)
 * [Rotate the camera](http://habrahabr.ru/post/185604/)
 * [Game Streaming](http://limelight-stream.com/)
-* [16](http://raspberrypi.ru/blog/readblog/400.html)
 
 4. On the good would have to take the normal camera.
 5. Right permanent lighting. 
 6. Deliver the correct germ. 
 7. Properly mount (add music).
-
-* [17 - Робот для видеонаблюдения на Raspberry Pi](http://xakep.ru/video-robots-rapberry-pi/)
 
 # See also
 
