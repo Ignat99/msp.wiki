@@ -7,6 +7,7 @@
 * [Raspberry Pi as low-cost HD surveillance camera](http://www.codeproject.com/Articles/665518/Raspberry-Pi-as-low-cost-HD-surveillance-camera?msg=4682953#xx4682953xx)
 * [8](http://habrahabr.ru/post/202334/)
 * [9](http://habrahabr.ru/post/180227/)
+
 1. For some strange reason webcam on PI did not want to shoot images 640x480, only 320x200, can supply enough? 
 2. Without LED flasher was not clear whether it works! I highly recommend doing the operation indicator plant eventually got out of the frame, it is necessary to examine the question in advance and make the appropriate equipment 
 3. Sun - well, very bright, the camera go crazy;)
