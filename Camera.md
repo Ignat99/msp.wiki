@@ -5,6 +5,7 @@
 * [4](http://habrahabr.ru/post/181930/)
 * [5](http://habrahabr.ru/post/208058/)
 * [mjpg-streamer web page authentication](http://www.friendlyarm.net/forum/topic/930)
+* [DynDNS - Raspberry Pi Webcam Over the Internet Using MJPG-Streamer](http://jacobsalmela.com/raspberry-pi-webcam-using-mjpg-streamer-over-internet/)
 * [Motion на Rpi](http://habrahabr.ru/post/168589/)
 * [Raspberry Pi as low-cost HD surveillance camera](http://www.codeproject.com/Articles/665518/Raspberry-Pi-as-low-cost-HD-surveillance-camera?msg=4682953#xx4682953xx)
 * [16](http://raspberrypi.ru/blog/readblog/400.html)
