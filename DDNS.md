@@ -4,7 +4,6 @@
 
 * [Free dynamic DNS for Raspberry Pi](http://blog.mivia.dk/free-dynamic-dns-for-raspberry-pi/)
 
-or
 # inadyn
 
 * [Setup Dynamic DNS, DynDNS for FREE on Raspberry Pi, Ubuntu](http://www.techjawab.com/2013/06/setup-dynamic-dns-dyndns-for-free-on.html)
