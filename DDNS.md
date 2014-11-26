@@ -76,3 +76,31 @@ more /var/log/messages |grep INADYN
 ## yandex
 
 * [Homemade Dynamic DNS](http://habrahabr.ru/post/239465/)
+
+# Port forwarding
+
+## Net interface on SmartPhone
+
+* [List of netinterface](http://stackoverflow.com/questions/18144448/android-wlan0-doesnt-exist)
+
+busybox ifconfig -a
+
+rmnet0    Link encap:Point-to-Point Protocol  
+          inet addr:2.143.44.111  P-t-P:2.143.44.111  Mask:255.255.255.0
+
+wlan0     Link encap:Ethernet  HWaddr 20:64:32:5B:1F:5C  
+          inet addr:192.168.43.1  Bcast:192.168.43.255  Mask:255.255.255.0
+
+## iptables
+
+* [Проброс и перенаправление портов средствами iptables](http://www.it-simple.ru/?p=2250)
+
+iptables -t nat -A PREROUTING --dst 2.143.44.111 --protocol 6  --destination-port 8080 -j DNAT --to-destination 192.168.43.51
+
+iptables -L  -v -n
+
+iptables -I FORWARD 1 -i rmnet0 -o wlan0 -d 192.168.43.51 --protocol 6  -m tcp --destination-port 8080 -j ACCEPT
+
+### testing from outside of localnet
+
+curl "http://artak:123@ignat99.crabdance.com:8080"
