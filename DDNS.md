@@ -1,3 +1,5 @@
+* [use www.dyndns.org and more with raspberry pi](http://www.raspberrypi.org/forums/viewtopic.php?t=74385&p=533505)
+
 # ddclient
 
 * [Raspberry Pi as DynDNS Client (with SSL)](https://hexaju.wordpress.com/2013/03/20/raspberry-pi-as-dyndns-client-with-ssl/)
@@ -74,4 +76,3 @@ more /var/log/messages |grep INADYN
 ## yandex
 
 * [Homemade Dynamic DNS](http://habrahabr.ru/post/239465/)
-
