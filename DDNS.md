@@ -7,3 +7,9 @@
 Activation
 
 http://freedns.afraid.org/signup/activate.php?ffWSrv4fONdqAgYdetSNtSLj
+
+Right click on "Direct URL" and copy the URL and paste it somewhere.
+http://freedns.afraid.org/dynamic/update.php?ZmZXU3J2NGZPTmRxQWdZZGV0U050U0xqOjEzMDM2MTIy
+
+sudo apt-get install inadyn
+
