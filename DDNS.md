@@ -14,14 +14,22 @@
 
 Activation
 
+## Step1
+
 http://freedns.afraid.org/signup/activate.php?ffWSrv4fONdqAgYdetSNtSLj
+
+## Step2
 
 Right click on "Direct URL" and copy the URL and paste it somewhere.
 http://freedns.afraid.org/dynamic/update.php?ZmZXU3J2NGZPTmRxQWdZZGV0U050U0xqOjEzMDM2MTIy
 
+
+## Step3
+
 sudo apt-get install inadyn
 
-Step4
+## Step4
+
 Configure inadyn using the below steps:
 sudo nano /etc/inadyn.conf
 
@@ -47,7 +55,8 @@ export EDITOR=gedit && sudo crontab -e
 Add the following line:
 @reboot /usr/sbin/inadyn
 
-Step 5
+## Step 5
+
 Reboot system and then run the following command to ensure inadyn is running:
 
 ps -A | grep inadyn
