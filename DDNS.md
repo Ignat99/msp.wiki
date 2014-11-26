@@ -105,7 +105,7 @@ And then the router will transmit the packet to the local network.
 
 Forward package that came to an external interface rmnet0, leaves the internal interface wlan0, and is designed for MJPG-steamer (192.168.43.51:8080) in LAN.
 
-iptables -I FORWARD 1 -i rmnet0 -o wlan0 -d 192.168.43.51 --protocol 6  -m tcp --destination-port 8080 -j ACCEPT
+     iptables -I FORWARD 1 -i rmnet0 -o wlan0 -d 192.168.43.51 --protocol 6  -m tcp --destination-port 8080 -j ACCEPT
 
 ### testing from outside of localnet
 
