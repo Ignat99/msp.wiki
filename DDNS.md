@@ -71,4 +71,7 @@ Or, you can just ping it to test ping techhome.homenet.org
 To check the logs you can use this:
 more /var/log/messages |grep INADYN
 
+## yandex
+
+* [Homemade Dynamic DNS](http://habrahabr.ru/post/239465/)
 
