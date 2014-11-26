@@ -13,3 +13,45 @@ http://freedns.afraid.org/dynamic/update.php?ZmZXU3J2NGZPTmRxQWdZZGV0U050U0xqOjE
 
 sudo apt-get install inadyn
 
+Step4
+Configure inadyn using the below steps:
+sudo nano /etc/inadyn.conf
+
+And add the following contains in it replacing the actual values:
+
+--username techhome
+--password mypassword
+--update_period 3600
+--forced_update_period 14400
+--alias techhome.homenet.org,alphanumeric key
+--background
+--dyndns_system default@freedns.afraid.org
+--syslog
+
+
+
+
+Step 4
+Now, we need to ensure that the DNS updater (Inadyn) runs automatically after every re-boot
+
+export EDITOR=gedit && sudo crontab -e
+
+Add the following line:
+@reboot /usr/sbin/inadyn
+
+Step 5
+Reboot system and then run the following command to ensure inadyn is running:
+
+ps -A | grep inadyn
+
+You can trying ssh-ing from another computer over the internet
+ssh username@techhome.homenet.org
+
+Or, if any web server is running, then simply browse to  http://techhome.homenet.org
+
+Or, you can just ping it to test ping techhome.homenet.org
+
+To check the logs you can use this:
+more /var/log/messages |grep INADYN
+
+
