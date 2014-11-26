@@ -95,9 +95,15 @@ wlan0     Link encap:Ethernet  HWaddr 20:64:32:5B:1F:5C
 
 * [Проброс и перенаправление портов средствами iptables](http://www.it-simple.ru/?p=2250)
 
-iptables -t nat -A PREROUTING --dst 2.143.44.111 --protocol 6  --destination-port 8080 -j DNAT --to-destination 192.168.43.51
+Read: If an incoming packet came from outside the gateway (2.143.44.111), but is a MJPG-steamer (port 8080), the destination address is replaced with the local address 192.168.43.51. 
 
-iptables -L  -v -n
+     iptables -t nat -A PREROUTING --dst 2.143.44.111 --protocol 6  --destination-port 8080 -j DNAT --to-destination 192.168.43.51
+
+And then the router will transmit the packet to the local network.
+
+     iptables -L  -v -n
+
+Forward package that came to an external interface rmnet0, leaves the internal interface wlan0, and is designed for MJPG-steamer (192.168.43.51:8080) in LAN.
 
 iptables -I FORWARD 1 -i rmnet0 -o wlan0 -d 192.168.43.51 --protocol 6  -m tcp --destination-port 8080 -j ACCEPT
 
