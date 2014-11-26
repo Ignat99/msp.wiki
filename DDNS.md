@@ -1,4 +1,5 @@
-*[Setup Dynamic DNS / DynDNS for *FREE* on Raspberry Pi / Ubuntu](http://www.techjawab.com/2013/06/setup-dynamic-dns-dyndns-for-free-on.html)
+*[Setup Dynamic DNS, DynDNS for *FREE* on Raspberry Pi, Ubuntu](http://www.techjawab.com/2013/06/setup-dynamic-dns-dyndns-for-free-on.html)
+*[Raspberry Pi as DynDNS Client (with SSL)](https://hexaju.wordpress.com/2013/03/20/raspberry-pi-as-dyndns-client-with-ssl/)
 
 *[Register for a Free domain](http://freedns.afraid.org/signup/)
 *[Logon to FreeDNS](http://freedns.afraid.org/dynamic/)
