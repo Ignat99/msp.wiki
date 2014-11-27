@@ -1,3 +1,5 @@
+*[Как из Raspberry Pi сделать живую камеру](http://linux.cpms.ru/?p=7732)
+*[Raspberry Pi и mjpg-streamer или видеотрансляция с "малины"](http://raspberrypi.ru/blog/readblog/551.html)
 * [Как сделать WI-FI камеру видеонаблюдения за 1200 рублей](http://mainloop.ru/linux-os/make-lowcost-wifi-webcam.html)
 * [RPi USB Webcams](http://elinux.org/RPi_USB_Webcams)
 * [ebay](http://www.ebay.com/itm/Raspberry-Pi-Camera-Board-w-M12x0-5-mount-Lens-/271643090285?pt=LH_DefaultDomain_0&hash=item3f3f309d6d)
