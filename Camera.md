@@ -26,6 +26,7 @@
 * [13](http://habrahabr.ru/company/camira/blog/226351/)
 * [Rotate the camera](http://habrahabr.ru/post/185604/)
 * [Game Streaming](http://limelight-stream.com/)
+* [Инфракрасная камера для Arduino / Raspberry PI за $350 ](http://geektimes.ru/post/243343/)
 
 4. On the good would have to take the normal camera.
 5. Right permanent lighting. 
