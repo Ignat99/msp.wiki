@@ -27,6 +27,7 @@
 * [Rotate the camera](http://habrahabr.ru/post/185604/)
 * [Game Streaming](http://limelight-stream.com/)
 * [Инфракрасная камера для Arduino / Raspberry PI за $350 ](http://geektimes.ru/post/243343/)
+* [Raspberry Pi 5MP 1080P Camera NoIR (No IR Filter) Night Vision Module](http://www.amazon.com/gp/product/B00G76YEU8/ref=as_li_tl?ie=UTF8&camp=1789)
 
 4. On the good would have to take the normal camera.
 5. Right permanent lighting. 
