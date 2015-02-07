@@ -25,6 +25,7 @@
 * [Pycrypto](https://github.com/mothran/bunny)
 * [PuTTY, Xming](http://raspberrypi.ru/blog/readblog/42.html)
 * [Greenhouse monitoring and automation using Java + Raspberry Pi](https://bitbucket.org/Temdegon/greenhouse)
+* [Hash of RPi kernel for "sudo rpi-update f74b92... "](https://github.com/Hexxeh/rpi-firmware/commits/master)
 
 Wayland, Weston (compositing manager Wayland), Pixmap, Smalltalk, Squeek.
 
