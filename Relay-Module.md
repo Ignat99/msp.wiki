@@ -20,3 +20,4 @@
 * [SainSmart 2 Channel 5V Solid State Relay Module Board](http://www.sainsmart.com/arduino-compatibles-1/relay/solid-state-relay/sainsmart-2-channel-5v-solid-state-relay-module-board-omron-ssr-avr-dsp-arduino.html)
 * [Power supply confirmed as 5V micro USB](http://www.raspberrypi.org/power-supply-confirmed-as-5v-micro-usb/)
 * [RBoard](http://imall.iteadstudio.com/im120618001.html)
+* [PIIO A GPIO Board For Raspberry PI](https://www.kickstarter.com/projects/1915118535/piio-a-gpio-board-for-raspberry-pi?ref=category)
