@@ -34,6 +34,16 @@
 6. Deliver the correct germ. 
 7. Properly mount (add music).
 
+=RTSP=
+
+RPi camera
+
+`raspivid -o - -t 0 -n | cvlc -vvv stream:///dev/stdin --sout '#rtp{sdp=rtsp://:8554/}' :demux=h264`
+
+USB UVC camera
+
+`cvlc v4l2:///dev/video1:chroma=h264:width=800 --sout '#rtp{sdp=rtsp://:8080/stream.sdp}' -vv`
+
 # See also
 
 * [[IR]]
