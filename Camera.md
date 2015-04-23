@@ -34,7 +34,7 @@
 6. Deliver the correct germ. 
 7. Properly mount (add music).
 
-=RTSP=
+= RTSP =
 
 RPi camera
 
