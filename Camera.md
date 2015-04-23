@@ -38,6 +38,10 @@
 
 RPi camera
 
+[pi_streamer](https://github.com/codemonkeyricky/pi_streamer)
+
+or
+
 `raspivid -o - -t 0 -n | cvlc -vvv stream:///dev/stdin --sout '#rtp{sdp=rtsp://:8554/}' :demux=h264`
 
 USB UVC camera
