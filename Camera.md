@@ -46,8 +46,8 @@ or
 
 USB UVC camera
 
-*[uvch264_src compile](https://github.com/matthiasbock/gstreamer-phone/issues/4)
-*[Compiling gstreamer-plugins-bad/uvch264_src for the Raspberry Pi](https://github.com/matthiasbock/gstreamer-phone/issues/2)
+* [uvch264_src compile](https://github.com/matthiasbock/gstreamer-phone/issues/4)
+* [Compiling gstreamer-plugins-bad/uvch264_src for the Raspberry Pi](https://github.com/matthiasbock/gstreamer-phone/issues/2)
 
 `cvlc v4l2:///dev/video1:chroma=h264:width=800 --sout '#rtp{sdp=rtsp://:8080/stream.sdp}' -vv`
 
