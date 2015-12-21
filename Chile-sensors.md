@@ -28,12 +28,15 @@ Price
 * $4,004 + IVA
 * $4,765 IVA incl.
 
+[Connection scheme]()
+
 ##[DHT11 Temperature and Humidity Sensor](http://www.olimex.cl/product_info.php?products_id=1632&product__name=DHT11_Temperature_and_Humidity_Sensor)
 [SKU: MCI-SEN-01632][MFG#: DFR0067]
 
 Price
 * $4,004 + IVA
 * $4,765 IVA incl.
+
 [Connection scheme]()
 
 ## [JST Jumper 4 Wire Assembly](http://www.olimex.cl/product_info.php?products_id=970&product__name=JST_Jumper_4_Wire_Assembly)
