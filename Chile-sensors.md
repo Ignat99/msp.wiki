@@ -7,6 +7,7 @@
 Price
 * $57,838 + IVA
 * $68,827 IVA incl.
+
 [Connection scheme](http://www.dfrobot.com/wiki/index.php/Analog_EC_Meter_SKU:DFR0300)
 
 ##[Analog pH Meter Pro](http://www.olimex.cl/product_info.php?products_id=1591&product__name=Analog_pH_Meter_Pro)
