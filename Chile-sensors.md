@@ -1,6 +1,6 @@
 # Chile sensors
 
-[Analog Electrical Conductivity Meter (With Temperature Compensation)](http://www.olimex.cl/product_info.php?products_id=1586&product__name=Analog_Electrical_Conductivity_Meter_(With_Temperature_Compensation)
+[Analog Electrical Conductivity Meter - With Temperature Compensation](http://www.olimex.cl/product_info.php?products_id=1586&product__name=Analog_Electrical_Conductivity_Meter_(With_Temperature_Compensation)
 [SKU: MCI-TDD-01586]
 [MFG#: DFR0300]
  
