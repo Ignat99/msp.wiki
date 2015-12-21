@@ -8,74 +8,57 @@
 * $68,827 IVA incl.
 
 ##[Analog pH Meter Pro](http://www.olimex.cl/product_info.php?products_id=1591&product__name=Analog_pH_Meter_Pro)
-*[SKU: MCI-TDD-01591]
-*[MFG#: SEN0169]
-*Price
-*$49,442 + IVA
-*$58,836 IVA incl.
+* [SKU: MCI-TDD-01591]
+* [MFG#: SEN0169]
+* Price
+* $49,442 + IVA
+* $58,836 IVA incl.
 
 ##[Moisture Sensor](http://www.olimex.cl/product_info.php?products_id=929&product__name=Moisture_Sensor)
-*[SKU: MCI-SEN-00929]
-*[MFG#: SEN92355P]
-*Price
-*$4,004 + IVA
-*$4,765 IVA incl.
+* [SKU: MCI-SEN-00929]
+* [MFG#: SEN92355P]
+* Price
+* $4,004 + IVA
+* $4,765 IVA incl.
 
 ##[DHT11 Temperature and Humidity Sensor](http://www.olimex.cl/product_info.php?products_id=1632&product__name=DHT11_Temperature_and_Humidity_Sensor)
-*[SKU: MCI-SEN-01632]
-*[MFG#: DFR0067]
-*Price
-*$4,004 + IVA
-*$4,765 IVA incl.
+* [SKU: MCI-SEN-01632]
+* [MFG#: DFR0067]
+* Price
+* $4,004 + IVA
+* $4,765 IVA incl.
 
 ## [JST Jumper 4 Wire Assembly](http://www.olimex.cl/product_info.php?products_id=970&product__name=JST_Jumper_4_Wire_Assembly)
-*[SKU: MCI-ACC-00970]
-*[MFG#: 08392]
-*Таких 4 штуки
-*Price
-*$973 + IVA
-*$1,158 IVA incl.
+* [SKU: MCI-ACC-00970]
+* [MFG#: 08392]
+* Таких 4 штуки
+* Price
+* $973 + IVA
+* $1,158 IVA incl.
 
-
-Этих надо 3 штуки:
-[Temperature Sensor - Waterproof (DS18B20)]
+##[Temperature Sensor - Waterproof (DS18B20)]
 (http://www.olimex.cl/product_info.php?products_id=1520&product__name=Temperature_Sensor_Waterproof_(DS18B20)
-[SKU: MCI-SEN-01520]
-[MFG#: SEN-11050]
- 
-Price
-$7,642 + IVA
-$9,094 IVA incl.
+* [SKU: MCI-SEN-01520]
+* [MFG#: SEN-11050]
+* Этих надо 3 штуки: 
+* Price
+* $7,642 + IVA
+* $9,094 IVA incl.
+
+##[Water Flow sensor G1/2](http://www.olimex.cl/product_info.php?products_id=725&product__name=Water_Flow_sensor_G1_2)
+* [SKU: MCI-SEN-00725]
+* [MFG#: POW110D3B]
+* Price
+* $8,199 + IVA
+* $9,757 IVA incl.
 
 
-http://www.olimex.cl/product_info.php?products_id=725&product__name=Water_Flow_sensor_G1_2
-
- 
-
-
-	
-
-Water Flow sensor G1/2
-[SKU: MCI-SEN-00725]
-[MFG#: POW110D3B]
- 
-Price
-$8,199 + IVA
-$9,757 IVA incl.
-
-
-
-http://www.olimex.cl/product_info.php?products_id=842&product__name=Tarjeta_de_desarrollo_Olimexino_328_similar_a_Arduino
-
- 
-	
-Tarjeta de desarrollo Olimexino 328 - similar a Arduino
-[SKU: MCI-TDD-00842]
-[MFG#: OLIMEXINO-328]
- 
-Price
-$19,585 + IVA
-$23,306 IVA incl.
+##[Tarjeta de desarrollo Olimexino 328 - similar a Arduino](http://www.olimex.cl/product_info.php?products_id=842&product__name=Tarjeta_de_desarrollo_Olimexino_328_similar_a_Arduino)
+* [SKU: MCI-TDD-00842]
+* [MFG#: OLIMEXINO-328]
+* Price
+* $19,585 + IVA
+* $23,306 IVA incl.
 
 
 http://www.olimex.cl/product_info.php?products_id=811&product__name=Modulo_GSM_SIM340DZ_con_conexion_UEXT_para_placas_Olimex
