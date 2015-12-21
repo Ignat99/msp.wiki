@@ -1,3 +1,7 @@
+# Settings of program
+
+[Souliss](http://forum.katera.ru/index.php?/topic/48974-platforma-esp8266-dlia-katerov-i-iakht/?p=1765841)
+
 # Chile sensors
 
 ##[Analog Electrical Conductivity Meter - With Temperature Compensation]( http://www.olimex.cl/product_info.php?products_id=1586&product__name=Analog_Electrical_Conductivity_Meter_With_Temperature_Compensation )
