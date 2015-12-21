@@ -1,36 +1,32 @@
 # Chile sensors
 
-[Analog Electrical Conductivity Meter - With Temperature Compensation]( http://www.olimex.cl/product_info.php?products_id=1586&product__name=Analog_Electrical_Conductivity_Meter_With_Temperature_Compensation )
-[SKU: MCI-TDD-01586]
-[MFG#: DFR0300]
- 
-Price
-$57,838 + IVA
-$68,827 IVA incl.
+*[Analog Electrical Conductivity Meter - With Temperature Compensation]( http://www.olimex.cl/product_info.php?products_id=1586&product__name=Analog_Electrical_Conductivity_Meter_With_Temperature_Compensation )
+**[SKU: MCI-TDD-01586]
+**[MFG#: DFR0300]
+**Price
+**$57,838 + IVA
+**$68,827 IVA incl.
 
-[Analog pH Meter Pro](http://www.olimex.cl/product_info.php?products_id=1591&product__name=Analog_pH_Meter_Pro)
-[SKU: MCI-TDD-01591]
-[MFG#: SEN0169]
- 
-Price
-$49,442 + IVA
-$58,836 IVA incl.
+*[Analog pH Meter Pro](http://www.olimex.cl/product_info.php?products_id=1591&product__name=Analog_pH_Meter_Pro)
+**[SKU: MCI-TDD-01591]
+**[MFG#: SEN0169]
+**Price
+**$49,442 + IVA
+**$58,836 IVA incl.
 
-[Moisture Sensor](http://www.olimex.cl/product_info.php?products_id=929&product__name=Moisture_Sensor)
-[SKU: MCI-SEN-00929]
-[MFG#: SEN92355P]
- 
-Price
-$4,004 + IVA
-$4,765 IVA incl.
+*[Moisture Sensor](http://www.olimex.cl/product_info.php?products_id=929&product__name=Moisture_Sensor)
+**[SKU: MCI-SEN-00929]
+**[MFG#: SEN92355P]
+**Price
+**$4,004 + IVA
+**$4,765 IVA incl.
 
-[DHT11 Temperature and Humidity Sensor](http://www.olimex.cl/product_info.php?products_id=1632&product__name=DHT11_Temperature_and_Humidity_Sensor)
-[SKU: MCI-SEN-01632]
-[MFG#: DFR0067]
- 
-Price
-$4,004 + IVA
-$4,765 IVA incl.
+*[DHT11 Temperature and Humidity Sensor](http://www.olimex.cl/product_info.php?products_id=1632&product__name=DHT11_Temperature_and_Humidity_Sensor)
+**[SKU: MCI-SEN-01632]
+**[MFG#: DFR0067]
+**Price
+**$4,004 + IVA
+**$4,765 IVA incl.
 
 
 
