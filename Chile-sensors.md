@@ -18,21 +18,23 @@ Price
 * $49,442 + IVA
 * $58,836 IVA incl.
 
-[Connection scheme](http://www.dfrobot.com/wiki/index.php/Analog_EC_Meter_SKU:DFR0300)
+[Connection scheme](http://dfrobot.com/wiki/index.php/Analog_pH_Meter_Pro_SKU:SEN0169)
 
 ##[Moisture Sensor](http://www.olimex.cl/product_info.php?products_id=929&product__name=Moisture_Sensor)
-* [SKU: MCI-SEN-00929]
-* [MFG#: SEN92355P]
-* Price
+
+[SKU: MCI-SEN-00929][MFG#: SEN92355P]
+
+Price
 * $4,004 + IVA
 * $4,765 IVA incl.
 
 ##[DHT11 Temperature and Humidity Sensor](http://www.olimex.cl/product_info.php?products_id=1632&product__name=DHT11_Temperature_and_Humidity_Sensor)
-* [SKU: MCI-SEN-01632]
-* [MFG#: DFR0067]
-* Price
+[SKU: MCI-SEN-01632][MFG#: DFR0067]
+
+Price
 * $4,004 + IVA
 * $4,765 IVA incl.
+[Connection scheme]()
 
 ## [JST Jumper 4 Wire Assembly](http://www.olimex.cl/product_info.php?products_id=970&product__name=JST_Jumper_4_Wire_Assembly)
 * [SKU: MCI-ACC-00970]
