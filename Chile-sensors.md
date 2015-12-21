@@ -1,12 +1,6 @@
 # Chile sensors
 
-http://www.olimex.cl/product_info.php?products_id=1586&product__name=Analog_Electrical_Conductivity_Meter_(With_Temperature_Compensation
-
- 
-
-	
-
-Analog Electrical Conductivity Meter (With Temperature Compensation)
+[Analog Electrical Conductivity Meter (With Temperature Compensation)](http://www.olimex.cl/product_info.php?products_id=1586&product__name=Analog_Electrical_Conductivity_Meter_(With_Temperature_Compensation)
 [SKU: MCI-TDD-01586]
 [MFG#: DFR0300]
  
@@ -14,16 +8,7 @@ Price
 $57,838 + IVA
 $68,827 IVA incl.
 
-
-http://www.olimex.cl/product_info.php?products_id=1591&product__name=Analog_pH_Meter_Pro
-
-
- 
-
-	
-
-
-Analog pH Meter Pro
+[Analog pH Meter Pro](http://www.olimex.cl/product_info.php?products_id=1591&product__name=Analog_pH_Meter_Pro)
 [SKU: MCI-TDD-01591]
 [MFG#: SEN0169]
  
@@ -31,14 +16,7 @@ Price
 $49,442 + IVA
 $58,836 IVA incl.
 
-
-http://www.olimex.cl/product_info.php?products_id=929&product__name=Moisture_Sensor
-
-
- 
-
-	
-Moisture Sensor
+[Moisture Sensor](http://www.olimex.cl/product_info.php?products_id=929&product__name=Moisture_Sensor)
 [SKU: MCI-SEN-00929]
 [MFG#: SEN92355P]
  
@@ -46,11 +24,7 @@ Price
 $4,004 + IVA
 $4,765 IVA incl.
 
-http://www.olimex.cl/product_info.php?products_id=1632&product__name=DHT11_Temperature_and_Humidity_Sensor
-
- 
-	
-DHT11 Temperature and Humidity Sensor
+[DHT11 Temperature and Humidity Sensor](http://www.olimex.cl/product_info.php?products_id=1632&product__name=DHT11_Temperature_and_Humidity_Sensor)
 [SKU: MCI-SEN-01632]
 [MFG#: DFR0067]
  
@@ -63,14 +37,7 @@ $4,765 IVA incl.
 
 
 Таких 4 штуки
-http://www.olimex.cl/product_info.php?products_id=970&product__name=JST_Jumper_4_Wire_Assembly
-
- 
-
-	
-
-
-JST Jumper 4 Wire Assembly
+[JST Jumper 4 Wire Assembly](http://www.olimex.cl/product_info.php?products_id=970&product__name=JST_Jumper_4_Wire_Assembly)
 [SKU: MCI-ACC-00970]
 [MFG#: 08392]
  
@@ -80,11 +47,8 @@ $1,158 IVA incl.
 
 
 Этих надо 3 штуки:
-http://www.olimex.cl/product_info.php?products_id=1520&product__name=Temperature_Sensor_Waterproof_(DS18B20
-
- 
-	
-Temperature Sensor - Waterproof (DS18B20)
+[Temperature Sensor - Waterproof (DS18B20)]
+(http://www.olimex.cl/product_info.php?products_id=1520&product__name=Temperature_Sensor_Waterproof_(DS18B20)
 [SKU: MCI-SEN-01520]
 [MFG#: SEN-11050]
  
