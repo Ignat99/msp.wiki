@@ -39,29 +39,33 @@ Price
 
 [Connection scheme](http://geekelectronics.org/arduino/podklyuchenie-datchika-temperatury-i-vlazhnosti-dht22-k-arduino.html)
 
-## [JST Jumper 4 Wire Assembly](http://www.olimex.cl/product_info.php?products_id=970&product__name=JST_Jumper_4_Wire_Assembly)
-* [SKU: MCI-ACC-00970]
-* [MFG#: 08392]
-* Таких 4 штуки
-* Price
-* $973 + IVA
-* $1,158 IVA incl.
-
 ##[Temperature Sensor - Waterproof DS18B20](http://www.olimex.cl/product_info.php?products_id=1520&product__name=Temperature_Sensor_Waterproof_DS18B20)
-* [SKU: MCI-SEN-01520]
-* [MFG#: SEN-11050]
-* Этих надо 3 штуки: 
-* Price
+[SKU: MCI-SEN-01520][MFG#: SEN-11050]
+
+Piece: 3  
+
+Price
 * $7,642 + IVA
 * $9,094 IVA incl.
 
+[Connection scheme](http://www.tweaking4all.com/hardware/arduino/arduino-ethernet-data-push/)
+
+## [JST Jumper 4 Wire Assembly](http://www.olimex.cl/product_info.php?products_id=970&product__name=JST_Jumper_4_Wire_Assembly)
+[SKU: MCI-ACC-00970][MFG#: 08392]
+
+Piece 4 штуки
+
+Price
+* $973 + IVA
+* $1,158 IVA incl.
+
 ##[Water Flow sensor G1/2](http://www.olimex.cl/product_info.php?products_id=725&product__name=Water_Flow_sensor_G1_2)
-* [SKU: MCI-SEN-00725]
-* [MFG#: POW110D3B]
-* Price
+[SKU: MCI-SEN-00725][MFG#: POW110D3B]
+
+Price
+
 * $8,199 + IVA
 * $9,757 IVA incl.
-
 
 ##[Tarjeta de desarrollo Olimexino 328 - similar a Arduino](http://www.olimex.cl/product_info.php?products_id=842&product__name=Tarjeta_de_desarrollo_Olimexino_328_similar_a_Arduino)
 * [SKU: MCI-TDD-00842]
