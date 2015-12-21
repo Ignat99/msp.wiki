@@ -10,9 +10,10 @@
 ##[Analog pH Meter Pro](http://www.olimex.cl/product_info.php?products_id=1591&product__name=Analog_pH_Meter_Pro)
 * [SKU: MCI-TDD-01591]
 * [MFG#: SEN0169]
-* Price
+Price
 * $49,442 + IVA
 * $58,836 IVA incl.
+[Connection scheme](http://www.dfrobot.com/wiki/index.php/Analog_EC_Meter_SKU:DFR0300)
 
 ##[Moisture Sensor](http://www.olimex.cl/product_info.php?products_id=929&product__name=Moisture_Sensor)
 * [SKU: MCI-SEN-00929]
