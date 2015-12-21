@@ -1,8 +1,8 @@
 # Chile sensors
 
 ##[Analog Electrical Conductivity Meter - With Temperature Compensation]( http://www.olimex.cl/product_info.php?products_id=1586&product__name=Analog_Electrical_Conductivity_Meter_With_Temperature_Compensation )
-* [SKU: MCI-TDD-01586]
-* [MFG#: DFR0300]
+
+[SKU: MCI-TDD-01586] [MFG#: DFR0300]
 
 Price
 * $57,838 + IVA
@@ -11,12 +11,13 @@ Price
 [Connection scheme](http://www.dfrobot.com/wiki/index.php/Analog_EC_Meter_SKU:DFR0300)
 
 ##[Analog pH Meter Pro](http://www.olimex.cl/product_info.php?products_id=1591&product__name=Analog_pH_Meter_Pro)
-* [SKU: MCI-TDD-01591]
-* [MFG#: SEN0169]
+
+[SKU: MCI-TDD-01591][MFG#: SEN0169]
 
 Price
 * $49,442 + IVA
 * $58,836 IVA incl.
+
 [Connection scheme](http://www.dfrobot.com/wiki/index.php/Analog_EC_Meter_SKU:DFR0300)
 
 ##[Moisture Sensor](http://www.olimex.cl/product_info.php?products_id=929&product__name=Moisture_Sensor)
