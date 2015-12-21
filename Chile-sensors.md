@@ -37,7 +37,7 @@ Price
 * $4,004 + IVA
 * $4,765 IVA incl.
 
-[Connection scheme]()
+[Connection scheme](http://geekelectronics.org/arduino/podklyuchenie-datchika-temperatury-i-vlazhnosti-dht22-k-arduino.html)
 
 ## [JST Jumper 4 Wire Assembly](http://www.olimex.cl/product_info.php?products_id=970&product__name=JST_Jumper_4_Wire_Assembly)
 * [SKU: MCI-ACC-00970]
