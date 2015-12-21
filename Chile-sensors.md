@@ -36,8 +36,7 @@
 * $973 + IVA
 * $1,158 IVA incl.
 
-##[Temperature Sensor - Waterproof DS18B20]
-(http://www.olimex.cl/product_info.php?products_id=1520&product__name=Temperature_Sensor_Waterproof_(DS18B20)
+##[Temperature Sensor - Waterproof DS18B20](http://www.olimex.cl/product_info.php?products_id=1520&product__name=Temperature_Sensor_Waterproof_(DS18B20)
 * [SKU: MCI-SEN-01520]
 * [MFG#: SEN-11050]
 * Этих надо 3 штуки: 
